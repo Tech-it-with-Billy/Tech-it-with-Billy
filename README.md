@@ -28,16 +28,17 @@
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <a href="https://github.com/Tech-it-with-Billy">
-    <img
-      src="https://img.shields.io/badge/View%20GitHub%20Contributions-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="View GitHub Contributions"
-    />
-  </a>
+  <img
+    src="https://github.pumbas.net/api/contributions/Tech-it-with-Billy"
+    alt="Billy's GitHub Contribution Calendar"
+    width="100%"
+  />
 </p>
 
 <p align="center">
-  <i>Explore my contribution history and ongoing development activity.</i>
+  <a href="https://github.com/Tech-it-with-Billy?tab=overview#contribution-activity">
+    View full GitHub activity →
+  </a>
 </p>
 
 ---
