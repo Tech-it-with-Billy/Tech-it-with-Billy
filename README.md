@@ -6,7 +6,7 @@
 
 <p align="center">
   Building reliable, scalable applications and production systems
-  with Python, Django, and modern web technologies.
+  with Python, Django and modern web technologies.
 </p>
 
 <p align="center">
@@ -25,39 +25,26 @@
 
 ---
 
-## 📈 GitHub Contributions
-
-<p align="center">
-  <a href="https://github.com/users/Tech-it-with-Billy/contributions">
-    <img
-      src="https://img.shields.io/badge/Explore_My_Contribution_History-238636?style=for-the-badge&logo=github&logoColor=white"
-      alt="Explore GitHub Contributions"
-    />
-  </a>
-</p>
-
----
-
 ## 👨🏾‍💻 About Me
 
 I'm a Software Engineer specializing in backend development,
-API engineering, automation, and production systems.
+API engineering, automation and production systems.
 
 I primarily work with Python, Django, Django REST Framework,
-PostgreSQL, Redis, and Celery to build reliable backend services,
-integrations, and data-driven applications.
+PostgreSQL, Redis and Celery to build reliable backend services,
+integrations and data-driven applications.
 
 In my current role at Nawiri, I contribute to the backend
 development and production engineering of Chakula, a
 multi-platform product. My work includes API development,
 authentication systems, database integrations, asynchronous
-processing, payment workflows, and production infrastructure.
+processing, payment workflows and production infrastructure.
 
 I also have experience with React and JavaScript, allowing me
 to work across different application layers when needed.
 
 I enjoy solving practical engineering problems, designing
-maintainable systems, and building software that addresses
+maintainable systems and building software that addresses
 real-world business requirements.
 
 ---
@@ -124,7 +111,7 @@ people looking to rent vehicles.
 
 A Django REST API that calculates driving routes and
 recommends fuel stops based on station locations,
-recorded fuel prices, and vehicle range.
+recorded fuel prices and vehicle range.
 
 **Technical focus:**
 - OpenRouteService route integration.
@@ -138,28 +125,11 @@ PostgreSQL, OpenRouteService, Shapely, PyProj.
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Tech-it-with-Billy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
-    alt="GitHub Statistics"
-    height="180"
-  />
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tech-it-with-Billy&layout=compact&theme=github_dark&hide_border=true"
-    alt="Most Used Languages"
-    height="180"
-  />
-</p>
-
----
 
 ## 🤝 Let's Connect
 
 I'm interested in collaborating on software engineering
-projects, backend systems, API development, and practical
+projects, backend systems, API development and practical
 technology solutions.
 
 I'm also open to remote software engineering opportunities.
