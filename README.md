@@ -1,112 +1,171 @@
-<!-- GitHub Profile README Template -->
+<h1 align="center">Hi there 👋🏾, I'm Billy Ochieng</h1>
 
-<h1 align="center">Hi there 👋🏾, I'm Billy</h1>
-<h3 align="center">Software Engineer | Full Stack (React & Django) | Data-Informed Systems Builder</h3>
-
----
-
-🌟 <strong>About Me</strong>
----
-
-<p>
-I'm a software engineer focused on building reliable, scalable full-stack applications using modern frontend and backend technologies. I enjoy working across the stack — from clean, accessible user interfaces to well-structured APIs and databases.
-</p>
-
-<p>
-💡 I’m particularly interested in <strong>financial systems</strong>, <strong>business platforms</strong>, and <strong>data-aware applications</strong>. My background in data analysis helps me design software that is measurable, maintainable, and aligned with real business needs.
-</p>
-
----
-
-🛠️ <strong>Tech Stack & Tools</strong>
----
+<h3 align="center">
+  Software Engineer | Backend Development | API Engineering
+</h3>
 
 <p align="center">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  Building reliable, scalable applications and production systems
+  with Python, Django, and modern web technologies.
+</p>
 
-  <!-- Backend -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/billy-ochieng-ds-fa-se/">
+    LinkedIn
+  </a>
+  ·
+  <a href="https://github.com/Tech-it-with-Billy">
+    GitHub
+  </a>
+  ·
+  <a href="mailto:ochiengbilly02@gmail.com">
+    Email
+  </a>
+</p>
+
+---
+
+## 📈 GitHub Contributions
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Tech-it-with-Billy&theme=github-compact&hide_border=true"
+    alt="Billy's GitHub Contribution Activity"
+    width="100%"
+  />
+</p>
+
+---
+
+## 👨🏾‍💻 About Me
+
+I'm a Software Engineer specializing in backend development,
+API engineering, automation, and production systems.
+
+I primarily work with Python, Django, Django REST Framework,
+PostgreSQL, Redis, and Celery to build reliable backend services,
+integrations, and data-driven applications.
+
+In my current role at Nawiri, I contribute to the backend
+development and production engineering of Chakula, a
+multi-platform product. My work includes API development,
+authentication systems, database integrations, asynchronous
+processing, payment workflows, and production infrastructure.
+
+I also have experience with React and JavaScript, allowing me
+to work across different application layers when needed.
+
+I enjoy solving practical engineering problems, designing
+maintainable systems, and building software that addresses
+real-world business requirements.
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Backend Development**
+
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white"/>
-
-  <!-- Database -->
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 </p>
 
-<p align="center">
-  <!-- DevOps & Tooling -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-</p>
+**Databases & Data**
 
-<p align="center">
-  <!-- Data -->
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </p>
 
----
+**Frontend Development**
 
-📌 <strong>Pinned Projects</strong>
----
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-- 🚗 <strong>AutoLuxe Car Rental Platform</strong>  
-  Full-stack platform built with React and Django featuring booking workflows, REST APIs, and PostgreSQL persistence.  
-  <em>Focus: full-stack integration, real-world business logic</em>
+**Infrastructure & Development Tools**
 
-- 🏦 <strong>Transaction Monitoring System API</strong>  
-  Django REST Framework backend with JWT authentication, role-based access, customer & transaction management, filtering, pagination, and API documentation.  
-  <em>Focus: backend architecture, security, data modeling</em>
-
----
-
-🚀 <strong>Current Projects</strong>
----
-
-- 🔨 Designing and iterating on **production-ready full-stack systems** with a strong emphasis on backend reliability and API design.
-- ⚙️ Implementing **CI/CD pipelines with GitHub Actions** for testing and automated deployments.
-- 💼 Building **finance and operations-focused software** that mirrors real-world engineering requirements.
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+</p>
 
 ---
 
-📈 <strong>GitHub Stats</strong>
+## 🚀 Featured Projects
+
+### 🚗 AutoLUXE — Car Rental Marketplace
+
+A car rental marketplace connecting vehicle owners with
+people looking to rent vehicles.
+
+**Technical focus:**
+- Django and Django REST Framework backend.
+- REST API development and authentication.
+- Vehicle management and booking workflows.
+- PostgreSQL data persistence.
+- React frontend integration.
+
+**Technologies:** Python, Django, DRF, React, PostgreSQL.
+
+### ⛽ Fuel Route Optimizer
+
+A Django REST API that calculates driving routes and
+recommends fuel stops based on station locations,
+recorded fuel prices, and vehicle range.
+
+**Technical focus:**
+- OpenRouteService route integration.
+- Geospatial filtering of fuel stations using Shapely.
+- Fuel price lookup from imported datasets.
+- Multi-stop fuel planning.
+- Estimated refuelling cost calculations.
+
+**Technologies:** Python, Django REST Framework,
+PostgreSQL, OpenRouteService, Shapely, PyProj.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Tech-it-with-Billy&show_icons=true&theme=github_dark&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tech-it-with-Billy&layout=compact&theme=github_dark&hide_border=true"
+    height="165"
+  />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in collaborating on software engineering
+projects, backend systems, API development, and practical
+technology solutions.
+
+I'm also open to remote software engineering opportunities.
+
+- 📧 Email: ochiengbilly02@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/billy-ochieng-ds-fa-se/
+- 💻 GitHub: https://github.com/Tech-it-with-Billy
+
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tech-it-with-Billy&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tech-it-with-Billy&layout=compact&theme=tokyonight" />
+  <i>Building software that works today — and still works tomorrow.</i>
 </p>
-
----
-
-📫 <strong>Let’s Connect</strong>
----
-
-<p>
-💬 I’m open to collaborating, contributing to open-source, and discussing software engineering opportunities at junior to mid-level. Always happy to learn and build with others.
-</p>
-
-- 📧 Email: ochiengbilly02@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/billy-ochieng-ds-fa-se/  
-
----
-
-🎯 <strong>Goals for 2025</strong>
----
-
-- ✅ Ship and maintain production-grade software systems
-- ✅ Grow as a backend-focused full-stack engineer
-- ✅ Contribute meaningfully to open-source projects
-- ✅ Secure a junior to mid-level software engineering role
-
----
-
-📌 <em>“Build software that works today — and still works tomorrow.”</em>
-
----
