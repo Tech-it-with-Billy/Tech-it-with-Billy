@@ -28,17 +28,12 @@
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <a href="https://github.com/Tech-it-with-Billy?tab=overview#contribution-activity">
+  <a href="https://github.com/users/Tech-it-with-Billy/contributions">
     <img
-      src="https://img.shields.io/badge/View_My_GitHub_Contributions-238636?style=for-the-badge&logo=github&logoColor=white"
-      alt="View GitHub Contributions"
+      src="https://img.shields.io/badge/Explore_My_Contribution_History-238636?style=for-the-badge&logo=github&logoColor=white"
+      alt="Explore GitHub Contributions"
     />
   </a>
-</p>
-
-<p align="center">
-  Explore my contribution history, daily activity,
-  and development progress directly on GitHub.
 </p>
 
 ---
