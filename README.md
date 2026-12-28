@@ -28,17 +28,17 @@
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Tech-it-with-Billy/Tech-it-with-Billy/output/heatmap-dark.svg"
-    />
+  <a href="https://github.com/Tech-it-with-Billy?tab=overview#contribution-activity">
     <img
-      src="https://raw.githubusercontent.com/Tech-it-with-Billy/Tech-it-with-Billy/output/heatmap.svg"
-      alt="Billy's GitHub contribution heatmap"
-      width="100%"
+      src="https://img.shields.io/badge/View_My_GitHub_Contributions-238636?style=for-the-badge&logo=github&logoColor=white"
+      alt="View GitHub Contributions"
     />
-  </picture>
+  </a>
+</p>
+
+<p align="center">
+  Explore my contribution history, daily activity,
+  and development progress directly on GitHub.
 </p>
 
 ---
