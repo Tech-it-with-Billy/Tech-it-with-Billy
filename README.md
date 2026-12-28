@@ -28,17 +28,17 @@
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <img
-    src="https://github.pumbas.net/api/contributions/Tech-it-with-Billy"
-    alt="Billy's GitHub Contribution Calendar"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Tech-it-with-Billy?tab=overview#contribution-activity">
-    View full GitHub activity →
-  </a>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Tech-it-with-Billy/Tech-it-with-Billy/output/heatmap-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Tech-it-with-Billy/Tech-it-with-Billy/output/heatmap.svg"
+      alt="Billy's GitHub contribution heatmap"
+      width="100%"
+    />
+  </picture>
 </p>
 
 ---

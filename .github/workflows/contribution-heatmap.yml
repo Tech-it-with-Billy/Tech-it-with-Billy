@@ -1,0 +1,35 @@
+name: Update Contribution Heatmap
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate contribution heatmap
+        uses: HowardZlh/github-action-shares@v1
+        with:
+          source: user
+          target: Tech-it-with-Billy
+          label: contributions
+          window: year
+          out-dir: dist
+
+      - name: Publish generated SVG
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
