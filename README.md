@@ -28,11 +28,16 @@
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Tech-it-with-Billy&theme=github-compact&hide_border=true"
-    alt="Billy's GitHub Contribution Activity"
-    width="100%"
-  />
+  <a href="https://github.com/Tech-it-with-Billy">
+    <img
+      src="https://img.shields.io/badge/View%20GitHub%20Contributions-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="View GitHub Contributions"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <i>Explore my contribution history and ongoing development activity.</i>
 </p>
 
 ---
@@ -141,12 +146,15 @@ PostgreSQL, OpenRouteService, Shapely, PyProj.
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Tech-it-with-Billy&show_icons=true&theme=github_dark&hide_border=true"
-    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Tech-it-with-Billy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
+    alt="GitHub Statistics"
+    height="180"
   />
+
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tech-it-with-Billy&layout=compact&theme=github_dark&hide_border=true"
-    height="165"
+    alt="Most Used Languages"
+    height="180"
   />
 </p>
 
